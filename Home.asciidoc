@@ -1,4 +1,7 @@
 Welcome to the semantic_parsing_szte_bme wiki!
 
 
-[Reading list]
+### Reading list:
+
+"Conneau et al (2017): Supervised Learning of Universal Sentence Representations from
+Natural Language Inference Data":https://arxiv.org/pdf/1705.02364.pdf
