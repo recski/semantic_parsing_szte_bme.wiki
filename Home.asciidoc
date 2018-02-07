@@ -1,0 +1,4 @@
+Welcome to the semantic_parsing_szte_bme wiki!
+
+
+[[Reading list]]
