@@ -1,0 +1,24 @@
+## 03/08/2018
+
+## 03/01/2018
+- we ended up using Google Hangouts for the meeting, since that works well on all platforms and also allows for more than 2 participants. We'll try to do the same next week: I scheduled a Hangouts call and added Vera, Ricsi, and Gábor; please let me know if anyone else is planning to join the call from "outside".
+
+- baseline systems for the NLI task were briefly introduced by their respective developers: Vanda, Kinga, Péter, and Ádám. They will all upload and briefly document their code (and results, if any!) to our shared repository (https://github.com/recski/semantic_parsing_szte_bme) within the next few days. We'll all have a look before Thursday to get an overview of what they've been up to.
+
+- we'll compile a list of papers on the wiki page of the above repository and each week we'll ask someone to present one of them.
+
+## 01/18/2018
+
+- in the beginning we shall focus on the multNLI task on kaggle:
+https://www.kaggle.com/c/multinli-matched-open-evaluation
+
+- in the next two weeks each of us will try to think of a simple baseline, implement it and test it on the above dataset, to get our first insights about the task and the data.
+
+- we'll have regular meetings via skype once a week, the time of which we'll vote on when spring term timetables finalized. I have set up a doodle with time slots from Monday through Friday, please
+indicate your preferences when you can:
+https://doodle.com/poll/sezksbc6vnfr3293
+
+- we'll share all code and documentation in a single GitHub repository, which I've set up under https://github.com/recski/semantic_parsing_szte_bme
+Please send me your GitHub usernames so I can add them as collaborators.
+
+- we'll start compiling a list of papers to read on the wiki page of the GitHub repository
