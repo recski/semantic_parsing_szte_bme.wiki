@@ -1,5 +1,19 @@
 ## 03/08/2018
+- our next meeting will be in two weeks, on the 22nd of March
 
+- Péter's [evaluator](https://github.com/recski/semantic_parsing_szte_bme/tree/master/nli_baseline/Evaluator) shall be the basis of a shared evaluation tool. Please contribute according to your needs and send pull requests
+
+- Vanda's [baseline](https://github.com/recski/semantic_parsing_szte_bme/tree/master/nli_baselines/Vanda) shall be the basis of shared code for using traditional ML methods (e.g. logistic regression)
+
+- Kinga and Gábor R. will build a module for simple NN experiments using pytorch, with help from Gábor B. in specifying common representations.
+
+- Our tentative agenda for next time:
+
+	- we'll discuss two papers from the [[Reading list]]: 
+		- Gong et al 2017 will be presented by Gábor B. and/or Vanda
+		- Conneau et al 2017 will be presented by Gábor R. and/or tbd
+
+	- Ádám will present his 4lang-related developments, focussing on a tool that allows all of us to use various 4lang 		representations in our experiments
 ## 03/01/2018
 - we ended up using Google Hangouts for the meeting, since that works well on all platforms and also allows for more than 2 participants. We'll try to do the same next week: I scheduled a Hangouts call and added Vera, Ricsi, and Gábor; please let me know if anyone else is planning to join the call from "outside".
 
