@@ -8,6 +8,7 @@
 - we'll compile a list of papers on the wiki page of the above repository and each week we'll ask someone to present one of them.
 
 ## 01/18/2018
+- we agreed to continue the conversation in English so that non-Hungarian students might join the project easier later on
 
 - in the beginning we shall focus on the multNLI task on kaggle:
 https://www.kaggle.com/c/multinli-matched-open-evaluation
