@@ -13,3 +13,6 @@ https://arxiv.org/abs/1802.03198
 * Nangia et al. (2017): The RepEval 2017 Shared Task: Multi-Genre Natural Language
  Inference with Sentence Representations
 https://arxiv.org/abs/1707.08172
+
+* Gururangan et al. (2018): Annotation Artifacts in Natural Language Inference Data
+https://arxiv.org/abs/1803.02324
