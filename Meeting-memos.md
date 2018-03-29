@@ -1,3 +1,18 @@
+## 03/29/2018
+- our next meeting will be in two weeks, on the 12th of April
+- we created a Slack team for the project, because mailing lists are so 20th century :)
+- Péter presented a strong baseline for the machine comprehension task that achieves around 69% accuracy
+- Kinga & Isti are working towards understanding the [paper](https://arxiv.org/pdf/1803.00191.pdf) and [pytorch code](https://github.com/intfloat/commonsense-rc) of the team currently in second place
+
+- Ádám introduced his HTTP service on top of the 4lang library, which is now accessible to all under hlt.bme.hu/4lang, see the [notebook](https://github.com/recski/semantic_parsing_szte_bme/blob/master/nli_baselines/Adam/4lang_demo.ipynb) for details.
+The above URL will also host an online interactive demo very soon.
+
+- We should also check out
+   - the [Race dataset](http://www.cs.cmu.edu/~glai1/data/race/)
+   - the [UCCA paser](http://www.cs.huji.ac.il/~danielh/ucca/)
+
+
+
 ## 03/08/2018
 - our next meeting will be in two weeks, on the 22nd of March
 
