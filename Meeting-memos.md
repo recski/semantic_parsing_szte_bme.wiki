@@ -1,3 +1,11 @@
+## 04/12/2018
+- our next meeting will be on the 19th of April
+- Kinga & Isti will add new features to the "commonsense-rc" system ([paper](https://arxiv.org/pdf/1803.00191.pdf), [code](https://github.com/intfloat/commonsense-rc)). In particular they will
+  - experiment with 4lang graphs as a substitute for / addition to ConceptNet graphs
+  - create an interface to add arbitrary features similar to that of Peter's [ML framework](https://github.com/recski/semantic_parsing_szte_bme/tree/master/machine_comprehension_baselines/Peter)
+
+- Ádám's 4lang service is up and running, under hlt.bme.hu/4lang, starter code is available in his [notebook](https://github.com/recski/semantic_parsing_szte_bme/blob/master/nli_baselines/Adam/4lang_demo.ipynb). The URL also hosts an interactive online demo of text_to_4lang and dict_to_4lang functionality
+
 ## 03/29/2018
 - our next meeting will be in two weeks, on the 12th of April
 - we created a Slack team for the project, because mailing lists are so 20th century :)
